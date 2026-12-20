@@ -3789,7 +3789,14 @@
       document.title = "Seoyeon's Album";
     } else if (name === 'new'){
       albumTitle.textContent = 'NEW';
-      albumSub.textContent = '최신 추가 컷 모음 — 데뷔 5인 인스타 스타일 시리즈 (총 20컷)"Mia's Album";
+      albumSub.textContent = '최신 추가 컷 모음 — 데뷔 5인 인스타 스타일 시리즈 (총 20컷)';
+      document.title = 'NEW';
+    } else if (name === 'group'){
+      albumTitle.textContent = '단체샷';
+      albumSub.textContent = '공개 8명 단체 컷 모음 (총 4컷) · 버전 442';
+      document.title = '단체샷';
+    } else {
+      albumTitle.textContent = "Mia's Album";
       albumSub.textContent = '확정 얼굴 기준의 컷 모음 (총 197컷) · 버전 442';
       document.title = "Mia's Album";
     }
