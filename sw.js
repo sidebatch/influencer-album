@@ -1,5 +1,5 @@
-const CACHE = 'influencer-album-v444';
-const IMGCACHE = 'album-images-v10';
+const CACHE = 'influencer-album-v445';
+const IMGCACHE = 'album-images-v11';
 const CORE = ['./', './index.html', './trainee.html', './manifest.webmanifest', './icon3-192.png', './icon3-512.png',
   './img/face-anchor.webp', './img/sua-anchor-main2.webp', './img/ciel-anchor-main.webp', './img/sena-anchor-main.webp', './img/lena-anchor-main5f.webp', './img/yuna-anchor-main2g.webp'];
 self.addEventListener('install', (e) => {
